@@ -1,6 +1,6 @@
 /* ==========================================================
    Pogłos · studio nagrań i podcastów
-   Design system: DESIGN.md (wersja "Pogłos", kolory zmienione)
+   Pogłos: kolory i komponenty
    Reguły układu: elayadesign/landing-page-design
    ========================================================== */
 
@@ -156,7 +156,7 @@ p, li, dd, blockquote { text-wrap: pretty; }
 .caption-2 { font-size: 14px; line-height: 20px; font-weight: 400; }
 .caption-3 { font-size: 12px; line-height: 16px; font-weight: 700; }
 .caption-5 { font-size: 12px; line-height: 16px; font-weight: 400; }
-/* Głos "etykiety" z DESIGN.md: wersaliki z szerokim światłem */
+/* Etykiety: wersaliki z szerokim światłem */
 .label { font-size: 12px; line-height: 16px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.4px; }
 
 .muted { color: var(--text-muted); }
@@ -484,7 +484,7 @@ p, li, dd, blockquote { text-wrap: pretty; }
   position: relative;
   aspect-ratio: 1 / 1;
   margin-bottom: var(--s-200);
-  border-radius: var(--r-md); /* 12 − 16 < 2, więc zwykły promień okładki z DESIGN.md */
+  border-radius: var(--r-md);
   overflow: hidden;
   color: var(--cover-ink);
   box-shadow: var(--shadow-medium);
